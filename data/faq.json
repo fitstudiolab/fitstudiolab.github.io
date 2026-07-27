@@ -1,0 +1,40 @@
+[
+  {
+    "category": {
+      "en": "ShippingCamApp & Privacy",
+      "vi": "ShippingCamApp & Quyền Riêng Tư"
+    },
+    "items": [
+      {
+        "question": {
+          "en": "Does ShippingCamApp upload my packaging videos to external cloud servers?",
+          "vi": "ShippingCamApp có tải video đóng hàng của tôi lên máy chủ trung gian không?"
+        },
+        "answer": {
+          "en": "No. All packaging videos, photo evidence, and order barcode labels remain 100% stored locally on your mobile device. FitStudioLab operates zero cloud storage servers for video content.",
+          "vi": "Không. Tất cả video đóng gói hàng, ảnh bằng chứng và mã đơn hàng đều được lưu trữ 100% cục bộ trên bộ nhớ điện thoại của bạn. FitStudioLab không vận hành máy chủ lưu trữ video trung gian."
+        }
+      },
+      {
+        "question": {
+          "en": "Why does ShippingCamApp require Camera and Storage permissions?",
+          "vi": "Tại sao ShippingCamApp lại yêu cầu quyền Máy ảnh và Lưu trữ?"
+        },
+        "answer": {
+          "en": "Camera permission is required to record video evidence and scan shipping labels. Storage permission is required to save output MP4/JPEG files directly into your phone memory.",
+          "vi": "Quyền Máy ảnh dùng để quay video bằng chứng đóng hàng và quét mã vận đơn. Quyền Lưu trữ dùng để xuất file MP4/JPEG trực tiếp vào thư viện hoặc bộ nhớ máy của bạn."
+        }
+      },
+      {
+        "question": {
+          "en": "How do I share evidence to Shopee, TikTok Shop, or shipping carriers?",
+          "vi": "Làm thế nào để tôi gửi bằng chứng cho Shopee, TikTok Shop hoặc nhà vận chuyển?"
+        },
+        "answer": {
+          "en": "You can tap the Share button inside ShippingCamApp to instantly send evidence files via Zalo, Messenger, Gmail, or Google Drive.",
+          "vi": "Bạn có thể ấn nút Chia sẻ ngay trong ShippingCamApp để gửi trực tiếp file video/ảnh bằng chứng qua Zalo, Messenger, Gmail hoặc Google Drive."
+        }
+      }
+    ]
+  }
+]

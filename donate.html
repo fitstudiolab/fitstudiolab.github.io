@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <title>Support & Donate - FitStudioLab Studio</title>
+  <meta name="description" content="Support independent, privacy-first mobile app development at FitStudioLab." />
+  <meta name="theme-color" content="#2563eb" />
+  
+  <link rel="canonical" href="https://fitstudiolab.com/donate.html" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml" />
+  
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="site-logo" aria-label="FitStudioLab Homepage">
+        <img src="assets/logo/logo.svg" alt="FitStudioLab Logo" class="site-logo__icon" />
+        <span>FitStudioLab</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main Navigation">
+        <ul class="site-nav__list" id="site-nav-list">
+          <li><a href="index.html" class="site-nav__link" data-i18n="nav_home">Home</a></li>
+          <li><a href="apps.html" class="site-nav__link" data-i18n="nav_apps">Apps</a></li>
+          <li><a href="donate.html" class="site-nav__link" data-i18n="nav_donate">Donate</a></li>
+          <li><a href="support.html" class="site-nav__link" data-i18n="nav_support">Support</a></li>
+          <li><a href="about.html" class="site-nav__link" data-i18n="nav_about">About</a></li>
+        </ul>
+
+        <button id="lang-toggle-btn" class="lang-toggle" aria-label="Change Language">EN | VI</button>
+
+        <button id="theme-toggle-btn" class="theme-toggle" aria-label="Toggle Theme Mode">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <button id="mobile-nav-toggle-btn" class="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="container" style="padding-top: 4rem; padding-bottom: 5rem;">
+      <div class="section-header">
+        <h1 class="section-header__title" data-i18n="donate_title">Support Development</h1>
+        <p class="section-header__subtitle" data-i18n="donate_subtitle">FitStudioLab relies on direct community contributions to stay independent, ad-free, and privacy-focused.</p>
+      </div>
+
+      <div class="donate-grid" id="donate-grid-container">
+        
+        <!-- PayPal Card -->
+        <article class="donate-card">
+          <div class="donate-card__icon">
+            <svg viewBox="0 0 24 24" width="56" height="56" fill="#2563eb"><path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944 3.72a.77.77 0 0 1 .761-.645h6.634c2.404 0 4.37.583 5.485 1.625 1.05 1.01 1.34 2.454.912 4.417-.7 3.324-3.13 5.253-6.666 5.253H9.288a.77.77 0 0 0-.76.645l-1.452 9.322z"/></svg>
+          </div>
+          <h3>PayPal</h3>
+          <p style="font-size: 0.875rem; margin-top: 0.5rem; margin-bottom: 1.5rem;" data-i18n="paypal_desc">Fast international one-time or recurring donations.</p>
+          <a id="donate-paypal-link" href="https://paypal.me/fitstudiolab" target="_blank" rel="noopener noreferrer" class="btn btn--primary" style="width: 100%;">
+            Donate via PayPal
+          </a>
+        </article>
+
+        <!-- GitHub Sponsors Card -->
+        <article class="donate-card">
+          <div class="donate-card__icon">
+            <svg viewBox="0 0 24 24" width="56" height="56" fill="#ea4c89"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </div>
+          <h3>GitHub Sponsors</h3>
+          <p style="font-size: 0.875rem; margin-top: 0.5rem; margin-bottom: 1.5rem;" data-i18n="github_sponsors_desc">Sponsor our development tools and applications.</p>
+          <a id="donate-github-link" href="https://github.com/sponsors/fitstudiolab" target="_blank" rel="noopener noreferrer" class="btn btn--secondary" style="width: 100%;">
+            Sponsor on GitHub
+          </a>
+        </article>
+
+        <!-- VietQR Direct Transfer Card -->
+        <article class="donate-card">
+          <div class="donate-card__icon">
+            <svg viewBox="0 0 24 24" width="56" height="56" fill="#10b981"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><rect x="7" y="7" width="4" height="4" fill="currentColor"/><rect x="13" y="7" width="4" height="4" fill="currentColor"/><rect x="7" y="13" width="4" height="4" fill="currentColor"/><path d="M13 13h4v4h-4z" fill="currentColor"/></svg>
+          </div>
+          <h3>VietQR Bank Transfer</h3>
+          <p style="font-size: 0.875rem; margin-top: 0.5rem; margin-bottom: 0.5rem;" data-i18n="vietqr_desc">Direct bank transfer via VietQR quick scan code.</p>
+          
+          <div class="qr-code-wrapper">
+            <img id="donate-vietqr-img" src="assets/images/970422-0905095335-compact.png" alt="VietQR Code" width="160" height="160" style="object-fit: contain; width: 160px; height: auto; max-height: 200px;" />
+          </div>
+
+          <p id="donate-vietqr-bank-text" style="font-size: 0.75rem; color: var(--color-muted); margin-bottom: 0.75rem; font-weight: 600;">
+            NGUYEN TRINH PHUC NHAN - MBBank: 0905095335
+          </p>
+
+          <button id="donate-vietqr-copy-btn" class="copy-btn" data-copy="NGUYEN TRINH PHUC NHAN - MBBank: 0905095335">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span data-i18n="btn_copy_bank">Copy Bank Info (MBBank)</span>
+          </button>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <div class="site-logo">
+            <img src="assets/logo/logo.svg" alt="FitStudioLab Logo" class="site-logo__icon" />
+            <span>FitStudioLab</span>
+          </div>
+          <p data-i18n="footer_brand_desc">Independent software studio building minimal, fast, and privacy-first Android applications.</p>
+        </div>
+
+        <div>
+          <h3 class="site-footer__column-title" data-i18n="footer_products">Products</h3>
+          <ul class="site-footer__list">
+            <li><a href="apps.html" class="site-footer__link">ShippingCamApp</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="site-footer__column-title" data-i18n="footer_resources">Resources</h3>
+          <ul class="site-footer__list">
+            <li><a href="support.html" class="site-footer__link" data-i18n="nav_support">Support & FAQ</a></li>
+            <li><a href="donate.html" class="site-footer__link" data-i18n="nav_donate">Donate</a></li>
+            <li><a href="about.html" class="site-footer__link" data-i18n="nav_about">About Studio</a></li>
+            <li><a href="privacy.html" class="site-footer__link" data-i18n="privacy_title">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="site-footer__column-title" data-i18n="footer_contact">Contact</h3>
+          <ul class="site-footer__list">
+            <li><a href="mailto:support@fitstudiolab.com" class="site-footer__link">Email Support</a></li>
+            <li><a href="support.html#bug-report" class="site-footer__link" data-i18n="bug_report_title">Report an Issue</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <div data-i18n="footer_rights">&copy; 2026 FitStudioLab. All rights reserved. Crafting privacy-first software.</div>
+        <div>
+          <a href="privacy.html" style="margin-right: 1rem; color: var(--color-muted);" data-i18n="privacy_title">Privacy Policy</a>
+          <a href="sitemap.xml" style="color: var(--color-muted);">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

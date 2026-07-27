@@ -1,0 +1,18 @@
+{
+  "paypal": {
+    "enabled": true,
+    "url": "https://paypal.me/fitstudiolab"
+  },
+  "githubSponsors": {
+    "enabled": true,
+    "url": "https://github.com/sponsors/fitstudiolab"
+  },
+  "vietqr": {
+    "enabled": true,
+    "bankName": "MBBank",
+    "accountNumber": "0905095335",
+    "accountHolder": "NGUYEN TRINH PHUC NHAN",
+    "qrImage": "assets/images/970422-0905095335-compact.png",
+    "copyText": "NGUYEN TRINH PHUC NHAN - MBbank: 0905095335"
+  }
+}

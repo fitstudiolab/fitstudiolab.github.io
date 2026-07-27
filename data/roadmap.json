@@ -1,0 +1,20 @@
+[
+  {
+    "quarter": "Q3 2026",
+    "title": "Battery Toolkit v2.5 Architecture Refactor",
+    "status": "In Progress",
+    "description": "Upgrading native Android battery monitoring service to Kotlin Coroutines and iOS 18 Live Activities integration."
+  },
+  {
+    "quarter": "Q4 2026",
+    "title": "FitFlow Cloud Sync (End-to-End Encrypted)",
+    "status": "Planned",
+    "description": "Optional zero-knowledge cloud synchronization protocol utilizing iCloud / Google Drive private application sandboxes."
+  },
+  {
+    "quarter": "Q1 2027",
+    "title": "Desktop Companion Suite (macOS / Windows)",
+    "status": "Researching",
+    "description": "Lightweight native desktop companions for NetPulse and FocusZen built using Rust and Webview native bindings."
+  }
+]

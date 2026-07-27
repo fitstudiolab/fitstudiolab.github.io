@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <title>Applications Catalog - FitStudioLab Studio</title>
+  <meta name="description" content="Browse all official Android applications developed by FitStudioLab. Fast, privacy-focused utilities." />
+  <meta name="theme-color" content="#2563eb" />
+  
+  <link rel="canonical" href="https://fitstudiolab.com/apps.html" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml" />
+  
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Applications Catalog - FitStudioLab Studio" />
+  <meta property="og:description" content="Explore our mobile applications." />
+  <meta property="og:url" content="https://fitstudiolab.com/apps.html" />
+  
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="site-logo" aria-label="FitStudioLab Homepage">
+        <img src="assets/logo/logo.svg" alt="FitStudioLab Logo" class="site-logo__icon" />
+        <span>FitStudioLab</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main Navigation">
+        <ul class="site-nav__list" id="site-nav-list">
+          <li><a href="index.html" class="site-nav__link" data-i18n="nav_home">Home</a></li>
+          <li><a href="apps.html" class="site-nav__link" data-i18n="nav_apps">Apps</a></li>
+          <li><a href="donate.html" class="site-nav__link" data-i18n="nav_donate">Donate</a></li>
+          <li><a href="support.html" class="site-nav__link" data-i18n="nav_support">Support</a></li>
+          <li><a href="about.html" class="site-nav__link" data-i18n="nav_about">About</a></li>
+        </ul>
+
+        <button id="lang-toggle-btn" class="lang-toggle" aria-label="Change Language">EN | VI</button>
+
+        <button id="theme-toggle-btn" class="theme-toggle" aria-label="Toggle Theme Mode">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <button id="mobile-nav-toggle-btn" class="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="container" style="padding-top: 4rem; padding-bottom: 5rem;">
+      <div class="section-header">
+        <h1 class="section-header__title" data-i18n="apps_catalog_title">Studio Application Suite</h1>
+        <p class="section-header__subtitle" data-i18n="apps_catalog_subtitle">Discover our lineup of lightweight, privacy-focused Android software.</p>
+      </div>
+
+      <div class="search-box">
+        <svg class="search-box__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="search" id="app-search-input" class="search-box__input" placeholder="Search applications..." data-i18n-placeholder="search_apps_placeholder" aria-label="Search applications" />
+      </div>
+
+      <div class="filter-tabs" id="category-tabs-container">
+        <!-- Rendered dynamically by main.js -->
+      </div>
+
+      <div class="app-grid" id="app-grid-container">
+        <!-- Dynamic content from data/apps.json rendered by main.js -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <div class="site-logo">
+            <img src="assets/logo/logo.svg" alt="FitStudioLab Logo" class="site-logo__icon" />
+            <span>FitStudioLab</span>
+          </div>
+          <p data-i18n="footer_brand_desc">Independent software studio building minimal, fast, and privacy-first Android applications.</p>
+        </div>
+
+        <div>
+          <h3 class="site-footer__column-title" data-i18n="footer_products">Products</h3>
+          <ul class="site-footer__list">
+            <li><a href="apps.html" class="site-footer__link">ShippingCamApp</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="site-footer__column-title" data-i18n="footer_resources">Resources</h3>
+          <ul class="site-footer__list">
+            <li><a href="support.html" class="site-footer__link" data-i18n="nav_support">Support & FAQ</a></li>
+            <li><a href="donate.html" class="site-footer__link" data-i18n="nav_donate">Donate</a></li>
+            <li><a href="about.html" class="site-footer__link" data-i18n="nav_about">About Studio</a></li>
+            <li><a href="privacy.html" class="site-footer__link" data-i18n="privacy_title">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="site-footer__column-title" data-i18n="footer_contact">Contact</h3>
+          <ul class="site-footer__list">
+            <li><a href="mailto:support@fitstudiolab.com" class="site-footer__link">Email Support</a></li>
+            <li><a href="support.html#bug-report" class="site-footer__link" data-i18n="bug_report_title">Report an Issue</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <div data-i18n="footer_rights">&copy; 2026 FitStudioLab. All rights reserved. Crafting privacy-first software.</div>
+        <div>
+          <a href="privacy.html" style="margin-right: 1rem; color: var(--color-muted);" data-i18n="privacy_title">Privacy Policy</a>
+          <a href="sitemap.xml" style="color: var(--color-muted);">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

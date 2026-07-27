@@ -1,0 +1,32 @@
+[
+  {
+    "date": "July 20, 2026",
+    "app": "Battery Toolkit Pro",
+    "version": "v2.4.1",
+    "changes": [
+      "Added support for 120W Ultra Fast Charging detection on modern Android devices.",
+      "Optimized battery temperature warning threshold notifications.",
+      "Reduced idle RAM usage down to under 12MB."
+    ]
+  },
+  {
+    "date": "June 14, 2026",
+    "app": "NetPulse Network Tool",
+    "version": "v3.1.0",
+    "changes": [
+      "Introduced Wi-Fi 7 channel congestion analyzer.",
+      "Added export functionality for raw ping metrics in CSV and JSON formats.",
+      "Fixed dark mode color contrast ratio on iOS OLED screens."
+    ]
+  },
+  {
+    "date": "May 02, 2026",
+    "app": "FitFlow Habits",
+    "version": "v1.8.0",
+    "changes": [
+      "Added lockscreen widget support for quick habit check-ins.",
+      "Implemented automated JSON backup and restore engine.",
+      "Updated UI icons to match system HIG guidelines."
+    ]
+  }
+]

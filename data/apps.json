@@ -1,0 +1,39 @@
+[
+  {
+    "id": "shipping-cam",
+    "name": "ShippingCamApp",
+    "description": {
+      "en": "Video & photo evidence recorder for order packaging and shipping label tracking. Built for online sellers & e-commerce store owners to resolve claims fast.",
+      "vi": "Ứng dụng quay video và chụp ảnh bằng chứng đóng gói hàng hóa, ghi vết mã đơn hàng vận chuyển dành riêng cho chủ shop bán hàng online và thương mại điện tử. Giúp giải quyết khiếu nại nhanh chóng và chống thất thoát."
+    },
+    "icon": "assets/logo/logo.svg",
+    "version": "v1.0.0",
+    "category": {
+      "en": "Utilities",
+      "vi": "Tiện ích"
+    },
+    "badge": {
+      "en": "Android Native",
+      "vi": "Android Native"
+    },
+    "featured": true,
+    "features": {
+      "en": [
+        "Order Packaging Video Recorder",
+        "Barcode & Shipping Label Scanner",
+        "Transparent Evidence Management",
+        "100% Secure Local Device Storage"
+      ],
+      "vi": [
+        "Quay video đóng hàng",
+        "Quét & Ghi dấu mã đơn",
+        "Quản lý bằng chứng minh bạch",
+        "Lưu trữ cục bộ an toàn"
+      ]
+    },
+    "googlePlay": "https://play.google.com/store/apps/details?id=com.fitstudiolab.shippingcam",
+    "appStore": "",
+    "github": "",
+    "privacy": "privacy.html"
+  }
+]
