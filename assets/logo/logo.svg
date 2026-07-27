@@ -1,17 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
-  <defs>
-    <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#2563eb" />
-      <stop offset="100%" stop-color="#10b981" />
-    </linearGradient>
-    <linearGradient id="shield-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#3b82f6" />
-      <stop offset="100%" stop-color="#059669" />
-    </linearGradient>
-  </defs>
-  <rect width="512" height="512" rx="112" fill="url(#logo-grad)" />
-  <!-- Studio Symbol: Intersecting dynamic rings & shield icon representing agility, precision, and privacy -->
-  <path d="M256 96 C 180 96, 128 148, 128 224 C 128 320, 256 416, 256 416 C 256 416, 384 320, 384 224 C 384 148, 332 96, 256 96 Z" fill="none" stroke="#ffffff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
-  <circle cx="256" cy="224" r="52" fill="#ffffff" />
-  <path d="M224 224 L248 248 L288 200" fill="none" stroke="#2563eb" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
-</svg>
+<?xml version="1.0" standalone="no"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" id="logo-svg" width="380" height="380" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Background -->
+                    <rect id="bg-rect" width="512" height="512" rx="0" fill="#FFFFFF"/>
+                    
+                    <!-- Outer Circle Ring (Optional) -->
+                    <circle id="outer-ring" cx="256" cy="256" r="236" stroke="#004680" stroke-width="12" fill="none" class="transition-all duration-300" style="display: block;"/>
+
+                    <!-- Logo Icon Group -->
+                    <g transform="translate(156, 75) scale(0.8)">
+                        <!-- Shield Background & Glow -->
+                        <path d="M128 20C190 20 236 40 236 40V120C236 195 180 250 128 270C76 250 20 195 20 120V40C20 40 66 20 128 20Z" fill="url(#shield_grad)" opacity="0.15"/>
+                        <path d="M128 28C182 28 224 45 224 45V118C224 186 174 235 128 253C82 235 32 186 32 118V45C32 45 74 28 128 28Z" stroke="url(#blue_grad)" stroke-width="10" fill="none" stroke-linejoin="round"/>
+
+                        <!-- Letter F + Tech Nodes + Arrow -->
+                        <!-- F Body Base -->
+                        <path d="M85 80 H165 M85 80 V200 M85 135 H145" stroke="url(#blue_grad)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+                        
+                        <!-- Dynamic Tech Circuit Line ending with Arrow -->
+                        <path d="M60 170 C 60 210, 100 225, 150 210 C 200 195, 210 130, 195 85 L 210 60" stroke="url(#cyan_grad)" stroke-width="12" stroke-linecap="round" fill="none"/>
+                        <!-- Arrow Head -->
+                        <path d="M190 55 L225 55 L225 90" stroke="url(#cyan_grad)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+                        <!-- Tech Circuit Nodes (Dots) -->
+                        <circle cx="60" cy="170" r="10" fill="#00A8FF"/>
+                        <circle cx="50" cy="130" r="7" fill="#004680"/>
+                        <path d="M50 130 C 50 150, 60 160, 60 170" stroke="#004680" stroke-width="5" fill="none"/>
+                        
+                        <circle cx="150" cy="210" r="8" fill="#00D2FF"/>
+                        <circle cx="195" cy="85" r="7" fill="#004680"/>
+                    </g>
+
+                    <!-- Text "FIT" -->
+                    <text x="256" y="375" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="78" fill="#003366" letter-spacing="2">FIT</text>
+
+                    <!-- Text "STUDIO LAB" -->
+                    <text x="256" y="425" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="28" fill="#475569" letter-spacing="8">STUDIO LAB</text>
+
+                    <!-- Gradients Definition -->
+                    <defs>
+                        <linearGradient id="blue_grad" x1="20" y1="20" x2="236" y2="270" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#0066CC"/>
+                            <stop offset="100%" stop-color="#002244"/>
+                        </linearGradient>
+                        <linearGradient id="cyan_grad" x1="60" y1="210" x2="225" y2="55" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#00D2FF"/>
+                            <stop offset="100%" stop-color="#0055FF"/>
+                        </linearGradient>
+                        <linearGradient id="shield_grad" x1="128" y1="20" x2="128" y2="270" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#0066CC"/>
+                            <stop offset="100%" stop-color="#00D2FF"/>
+                        </linearGradient>
+                    </defs>
+                </svg>

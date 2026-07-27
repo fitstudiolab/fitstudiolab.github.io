@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   
-  <title>Support & Donate - FitStudioLab Studio</title>
-  <meta name="description" content="Support independent, privacy-first mobile app development at FitStudioLab." />
+  <title>Support FitStudioLab - Independent Software Studio</title>
+  <meta name="description" content="Support independent, privacy-first mobile app development at FitStudioLab. Help us build better apps for everyone." />
   <meta name="theme-color" content="#2563eb" />
   
   <link rel="canonical" href="https://fitstudiolab.com/donate.html" />
@@ -18,6 +18,7 @@
 
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
+  <!-- Header & Navigation -->
   <header class="site-header">
     <div class="container site-header__inner">
       <a href="index.html" class="site-logo" aria-label="FitStudioLab Homepage">
@@ -37,7 +38,7 @@
         <button id="lang-toggle-btn" class="lang-toggle" aria-label="Change Language">EN | VI</button>
 
         <button id="theme-toggle-btn" class="theme-toggle" aria-label="Toggle Theme Mode">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <circle cx="12" cy="12" r="5"></circle>
             <line x1="12" y1="1" x2="12" y2="3"></line>
             <line x1="12" y1="21" x2="12" y2="23"></line>
@@ -51,7 +52,7 @@
         </button>
 
         <button id="mobile-nav-toggle-btn" class="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <line x1="3" y1="12" x2="21" y2="12"></line>
             <line x1="3" y1="6" x2="21" y2="6"></line>
             <line x1="3" y1="18" x2="21" y2="18"></line>
@@ -61,65 +62,297 @@
     </div>
   </header>
 
+  <!-- Main Content -->
   <main id="main-content">
-    <section class="container" style="padding-top: 4rem; padding-bottom: 5rem;">
-      <div class="section-header">
-        <h1 class="section-header__title" data-i18n="donate_title">Support Development</h1>
-        <p class="section-header__subtitle" data-i18n="donate_subtitle">FitStudioLab relies on direct community contributions to stay independent, ad-free, and privacy-focused.</p>
-      </div>
-
-      <div class="donate-grid" id="donate-grid-container">
-        
-        <!-- PayPal Card -->
-        <article class="donate-card">
-          <div class="donate-card__icon">
-            <svg viewBox="0 0 24 24" width="56" height="56" fill="#2563eb"><path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944 3.72a.77.77 0 0 1 .761-.645h6.634c2.404 0 4.37.583 5.485 1.625 1.05 1.01 1.34 2.454.912 4.417-.7 3.324-3.13 5.253-6.666 5.253H9.288a.77.77 0 0 0-.76.645l-1.452 9.322z"/></svg>
-          </div>
-          <h3>PayPal</h3>
-          <p style="font-size: 0.875rem; margin-top: 0.5rem; margin-bottom: 1.5rem;" data-i18n="paypal_desc">Fast international one-time or recurring donations.</p>
-          <a id="donate-paypal-link" href="https://paypal.me/fitstudiolab" target="_blank" rel="noopener noreferrer" class="btn btn--primary" style="width: 100%;">
-            Donate via PayPal
-          </a>
-        </article>
-
-        <!-- GitHub Sponsors Card -->
-        <article class="donate-card">
-          <div class="donate-card__icon">
-            <svg viewBox="0 0 24 24" width="56" height="56" fill="#ea4c89"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
-          </div>
-          <h3>GitHub Sponsors</h3>
-          <p style="font-size: 0.875rem; margin-top: 0.5rem; margin-bottom: 1.5rem;" data-i18n="github_sponsors_desc">Sponsor our development tools and applications.</p>
-          <a id="donate-github-link" href="https://github.com/sponsors/fitstudiolab" target="_blank" rel="noopener noreferrer" class="btn btn--secondary" style="width: 100%;">
-            Sponsor on GitHub
-          </a>
-        </article>
-
-        <!-- VietQR Direct Transfer Card -->
-        <article class="donate-card">
-          <div class="donate-card__icon">
-            <svg viewBox="0 0 24 24" width="56" height="56" fill="#10b981"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><rect x="7" y="7" width="4" height="4" fill="currentColor"/><rect x="13" y="7" width="4" height="4" fill="currentColor"/><rect x="7" y="13" width="4" height="4" fill="currentColor"/><path d="M13 13h4v4h-4z" fill="currentColor"/></svg>
-          </div>
-          <h3>VietQR Bank Transfer</h3>
-          <p style="font-size: 0.875rem; margin-top: 0.5rem; margin-bottom: 0.5rem;" data-i18n="vietqr_desc">Direct bank transfer via VietQR quick scan code.</p>
-          
-          <div class="qr-code-wrapper">
-            <img id="donate-vietqr-img" src="assets/images/970422-0905095335-compact.png" alt="VietQR Code" width="160" height="160" style="object-fit: contain; width: 160px; height: auto; max-height: 200px;" />
-          </div>
-
-          <p id="donate-vietqr-bank-text" style="font-size: 0.75rem; color: var(--color-muted); margin-bottom: 0.75rem; font-weight: 600;">
-            NGUYEN TRINH PHUC NHAN - MBBank: 0905095335
+    
+    <!-- 1. Hero Section -->
+    <section class="support-hero">
+      <div class="container">
+        <div class="support-hero__content">
+          <span class="support-hero__badge" data-i18n="hero_eyebrow">Independent Software Studio</span>
+          <h1 class="support-hero__title" data-i18n="donate_title">Support FitStudioLab</h1>
+          <p class="support-hero__subtitle" data-i18n="donate_subtitle">
+            You're not just making a donation —<br />
+            you're helping an independent studio build better apps for everyone.
           </p>
-
-          <button id="donate-vietqr-copy-btn" class="copy-btn" data-copy="NGUYEN TRINH PHUC NHAN - MBBank: 0905095335">
-            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-            <span data-i18n="btn_copy_bank">Copy Bank Info (MBBank)</span>
-          </button>
-        </article>
-
+          <div class="support-hero__actions">
+            <a href="#donate-options" class="btn btn--primary btn--lg">
+              <span data-i18n="btn_paypal_hero">❤️ Donate with PayPal</span>
+            </a>
+            <a href="#why-support" class="btn btn--secondary btn--lg" data-i18n="btn_learn_more">
+              Learn More
+            </a>
+          </div>
+        </div>
       </div>
     </section>
+
+    <!-- 2. Section: Why Support Us? -->
+    <section id="why-support" class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-header__title" data-i18n="why_support_title">Why Support Us?</h2>
+        </div>
+
+        <div class="grid-features">
+          <!-- Card 1: Continuous Development -->
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"/><path d="M9 12l-5 5"/><path d="M15 9l-5 5"/></svg>
+            </div>
+            <h3 class="feature-card__title" data-i18n="why_card1_title">Continuous Development</h3>
+            <p class="feature-card__desc" data-i18n="why_card1_desc">Every donation allows us to spend more time improving existing apps and creating new ones.</p>
+          </article>
+
+          <!-- Card 2: Faster Updates -->
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3 class="feature-card__title" data-i18n="why_card2_title">Faster Updates</h3>
+            <p class="feature-card__desc" data-i18n="why_card2_desc">Your support helps us fix bugs, improve performance and release updates more frequently.</p>
+          </article>
+
+          <!-- Card 3: Privacy First -->
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="feature-card__title" data-i18n="why_card3_title">Privacy First</h3>
+            <p class="feature-card__desc" data-i18n="why_card3_desc">We believe useful apps should respect user privacy. Donations help us build products without relying on unnecessary data collection.</p>
+          </article>
+
+          <!-- Card 4: Less Advertising -->
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+            </div>
+            <h3 class="feature-card__title" data-i18n="why_card4_title">Less Advertising</h3>
+            <p class="feature-card__desc" data-i18n="why_card4_desc">We want to rely less on advertising and more on community support. Every donation helps us move toward cleaner user experiences.</p>
+          </article>
+
+          <!-- Card 5: Free For Everyone -->
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3 class="feature-card__title" data-i18n="why_card5_title">Free For Everyone</h3>
+            <p class="feature-card__desc" data-i18n="why_card5_desc">We strive to keep useful tools accessible to people around the world. Your support helps keep many of our apps free.</p>
+          </article>
+
+          <!-- Card 6: Independent Studio -->
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l8.72-8.72 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3 class="feature-card__title" data-i18n="why_card6_title">Independent Studio</h3>
+            <p class="feature-card__desc" data-i18n="why_card6_desc">FitStudioLab is an independent software studio. Every contribution directly supports future development.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Section: Where Your Donation Goes -->
+    <section class="section-padding bg-surface">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-header__title" data-i18n="where_title">Where Your Donation Goes</h2>
+          <p class="section-header__subtitle" data-i18n="where_subtitle">100% of community contributions are reinvested directly into software craftsmanship and operational essentials.</p>
+        </div>
+
+        <div class="checklist-grid">
+          <div class="checklist-item">
+            <div class="checklist-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <span class="checklist-item__text" data-i18n="where_item1">Development time</span>
+          </div>
+
+          <div class="checklist-item">
+            <div class="checklist-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <span class="checklist-item__text" data-i18n="where_item2">Testing on real devices</span>
+          </div>
+
+          <div class="checklist-item">
+            <div class="checklist-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <span class="checklist-item__text" data-i18n="where_item3">Google Play Developer account</span>
+          </div>
+
+          <div class="checklist-item">
+            <div class="checklist-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <span class="checklist-item__text" data-i18n="where_item4">Apple Developer Program</span>
+          </div>
+
+          <div class="checklist-item">
+            <div class="checklist-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <span class="checklist-item__text" data-i18n="where_item5">Software licenses</span>
+          </div>
+
+          <div class="checklist-item">
+            <div class="checklist-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <span class="checklist-item__text" data-i18n="where_item6">Cloud services</span>
+          </div>
+
+          <div class="checklist-item">
+            <div class="checklist-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <span class="checklist-item__text" data-i18n="where_item7">Website & domain</span>
+          </div>
+
+          <div class="checklist-item">
+            <div class="checklist-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <span class="checklist-item__text" data-i18n="where_item8">Customer support</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Section: Our Principles -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-header__title" data-i18n="principles_title">Our Principles</h2>
+          <p class="section-header__subtitle" data-i18n="principles_subtitle">The foundational values that guide everything we design, engineer, and release.</p>
+        </div>
+
+        <div class="grid-principles">
+          <article class="principle-card">
+            <span class="principle-card__num">01</span>
+            <p class="principle-card__text" data-i18n="principle1">Build apps that solve real problems.</p>
+          </article>
+
+          <article class="principle-card">
+            <span class="principle-card__num">02</span>
+            <p class="principle-card__text" data-i18n="principle2">Keep apps lightweight and fast.</p>
+          </article>
+
+          <article class="principle-card">
+            <span class="principle-card__num">03</span>
+            <p class="principle-card__text" data-i18n="principle3">Respect user privacy.</p>
+          </article>
+
+          <article class="principle-card">
+            <span class="principle-card__num">04</span>
+            <p class="principle-card__text" data-i18n="principle4">Listen to community feedback.</p>
+          </article>
+
+          <article class="principle-card">
+            <span class="principle-card__num">05</span>
+            <p class="principle-card__text" data-i18n="principle5">Continuously improve quality.</p>
+          </article>
+
+          <article class="principle-card">
+            <span class="principle-card__num">06</span>
+            <p class="principle-card__text" data-i18n="principle6">Build with passion, not just profit.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Section: Every Contribution Matters (Centered Quote) -->
+    <section class="section-padding quote-section">
+      <div class="container">
+        <blockquote class="quote-box">
+          <svg class="quote-box__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+          <p class="quote-box__text" data-i18n="quote_text">
+            “Whether it's $1 or $100,<br />
+            every contribution motivates us to keep building better apps.”
+          </p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- 6. Section: Donate Options -->
+    <section id="donate-options" class="section-padding bg-surface">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-header__title" data-i18n="donate_section_title">Donate</h2>
+          <p class="section-header__subtitle" data-i18n="donate_section_subtitle">Choose your preferred way to back independent software development.</p>
+        </div>
+
+        <div class="donate-grid" id="donate-grid-container">
+          
+          <!-- Primary PayPal Card -->
+          <article class="donate-card donate-card--featured">
+            <div class="donate-card__header">
+              <div class="donate-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="48" height="48" fill="#2563eb"><path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944 3.72a.77.77 0 0 1 .761-.645h6.634c2.404 0 4.37.583 5.485 1.625 1.05 1.01 1.34 2.454.912 4.417-.7 3.324-3.13 5.253-6.666 5.253H9.288a.77.77 0 0 0-.76.645l-1.452 9.322z"/></svg>
+              </div>
+              <div>
+                <h3 class="donate-card__title" data-i18n="paypal_card_title">PayPal</h3>
+                <p class="donate-card__subtitle" data-i18n="paypal_card_desc">Fast international one-time or recurring contributions via PayPal.Me</p>
+              </div>
+            </div>
+            <div class="donate-card__action">
+              <a id="donate-paypal-link" href="https://paypal.me/fitstudiolab" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg" style="width: 100%;">
+                <span data-i18n="paypal_btn_label">Support via PayPal.Me</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- VietQR Direct Transfer Card -->
+          <article class="donate-card">
+            <div class="donate-card__header">
+              <div class="donate-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="48" height="48" fill="#10b981"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><rect x="7" y="7" width="4" height="4" fill="currentColor"/><rect x="13" y="7" width="4" height="4" fill="currentColor"/><rect x="7" y="13" width="4" height="4" fill="currentColor"/><path d="M13 13h4v4h-4z" fill="currentColor"/></svg>
+              </div>
+              <div>
+                <h3 class="donate-card__title" data-i18n="vietqr_card_title">VietQR Bank Transfer</h3>
+                <p class="donate-card__subtitle" data-i18n="vietqr_card_desc">Direct bank transfer for supporters in Vietnam via VietQR quick scan.</p>
+              </div>
+            </div>
+
+            <div class="qr-code-wrapper">
+              <img id="donate-vietqr-img" src="assets/images/970422-0905095335-compact.png" alt="VietQR Bank Scan Code" width="180" height="180" loading="lazy" />
+            </div>
+
+            <p id="donate-vietqr-bank-text" class="donate-card__bank-info">
+              NGUYEN TRINH PHUC NHAN - MBBank: 0905095335
+            </p>
+
+            <button id="donate-vietqr-copy-btn" class="copy-btn" data-copy="NGUYEN TRINH PHUC NHAN - MBBank: 0905095335">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span data-i18n="btn_copy_bank">Copy Bank Info (MBBank)</span>
+            </button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Section: Thank You -->
+    <section class="section-padding thankyou-section">
+      <div class="container">
+        <div class="thankyou-card">
+          <div class="thankyou-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l8.72-8.72 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h2 class="thankyou-card__title" data-i18n="thankyou_title">Thank You</h2>
+          <p class="thankyou-card__text" data-i18n="thankyou_text">
+            Thank you for supporting independent software.<br />
+            Your generosity helps keep FitStudioLab growing.
+          </p>
+        </div>
+      </div>
+    </section>
+
   </main>
 
+  <!-- Site Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="site-footer__grid">
@@ -170,3 +403,4 @@
   <script src="js/main.js"></script>
 </body>
 </html>
+
